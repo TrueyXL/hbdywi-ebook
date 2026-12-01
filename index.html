@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta property="og:title" content="How Bad Do You Want It? Vol. 1 eBook"><meta property="og:image" content="cover.jpg"><title>How Bad Do You Want It? eBook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, warm and elegant: an author handing over her book
+   IDEA the book itself on a crimson table, with the "add to my shelf" moment
+   PICTURE the front cover, large, with a soft gold glow behind it
+   COLOUR deep crimson ground #3a0508→#6d0b10, cream ink #fbf3e6, gold #e2b04a accent
+   TYPE Fraunces display + Literata text (same faces as inside the ebook)
+   LAYOUT laptop: cover left, title + button + steps right; phone: title, cover, button, steps */
+:root{color-scheme:dark;--bg:#3a0508;--bg2:#6d0b10;--ink:#fbf3e6;--soft:#e9d6c0;--gold:#e2b04a;--line:rgba(226,176,74,.35)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:radial-gradient(120% 90% at 30% 20%,var(--bg2),var(--bg) 70%);background-color:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip;min-height:100vh}
+.wrap{max-width:1120px;margin:0 auto;padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.book{position:relative;justify-self:center;width:min(100%,400px)}
+.book::before{content:"";position:absolute;inset:8% -10% -4%;background:radial-gradient(closest-side,rgba(255,170,60,.45),transparent);filter:blur(6px);z-index:0}
+.book img{position:relative;z-index:1;display:block;width:100%;height:auto;border-radius:3px 8px 8px 3px;box-shadow:0 2px 0 rgba(255,255,255,.08) inset,-6px 0 0 #2a0305,0 28px 50px rgba(0,0,0,.55)}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+.vol{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,26px);color:var(--gold);margin:0 0 18px}
+.by{color:var(--soft);margin:0 0 26px}
+.btn{appearance:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#2a0305;font:600 18px/1 Literata,Georgia,serif;padding:18px 26px;border-radius:999px;min-height:56px;box-shadow:0 10px 24px rgba(0,0,0,.35);text-decoration:none}
+.btn:hover{background:#f0c25c}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:22px;height:22px}
+.meta{font-size:14px;color:var(--soft);margin:12px 0 0}
+#status{min-height:1.6em;font-size:15px;color:var(--ink);margin:10px 0 0}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+.how h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;margin:0 0 8px;color:var(--ink)}
+.how ol{margin:0;padding-left:1.2em;color:var(--soft);font-size:15.5px}
+.how li{margin:0 0 6px}
+.how b{color:var(--ink);font-weight:600}
+.blurb{grid-column:1/-1;border-top:1px solid var(--line);padding-top:26px;color:var(--soft);max-width:68ch;justify-self:center;text-align:left;font-size:16px}
+@media(max-width:760px){.wrap{grid-template-columns:minmax(0,1fr)}.book{width:min(70%,280px)}.intro{text-align:left}.how{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}
+</style>
+</head><body>
+
+<main class="wrap">
+  <div class="book"><img src="cover.jpg" alt="Front cover: How Bad Do You Want It? Volume One, The Work Starts Here, by Imani Green"></div>
+    <section class="intro">
+      <h1>How Bad Do You Want It?</h1>
+      <p class="vol">Volume One: The Work Starts Here</p>
+      <p class="by">Imani Green · A 24-day journey to start making moves</p>
+      <div class="cta">
+        <a class="btn" id="get" href="How-Bad-Do-You-Want-It-Vol1.epub" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Get the eBook</a>
+        <p class="meta">EPUB · 2 MB · opens in Apple Books and Google Play Books</p>
+              </div>
+      <div class="how">
+        <div>
+          <h2>iPhone or iPad</h2>
+          <ol>
+            <li>Tap <b>Get the eBook</b>.</li>
+            <li>Tap <b>Download</b>, then open it (↓ in Safari) and tap Share → <b>Books</b>.</li>
+            <li>It opens in Apple Books and stays in your library.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>Android</h2>
+          <ol>
+            <li>Tap <b>Get the eBook</b> to save it.</li>
+            <li>Open <b>Google Play Books</b> → Library → ⋮ → <b>Upload file</b>.</li>
+            <li>Pick <b>How-Bad-Do-You-Want-It-Vol1.epub</b>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  <p class="blurb">This is your starting point. <i>The Work Starts Here</i> is a 24-day journey designed to help you move beyond good intentions, confront what's keeping you stuck, and take the first real steps toward the vision God has placed in you.</p>
+</main>
+
+</body></html>
